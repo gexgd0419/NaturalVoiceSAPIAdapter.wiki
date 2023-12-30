@@ -1,5 +1,3 @@
-## SAPI 5 TTS XML to SSML translation
-
 The following table shows how this engine will translate SAPI 5 TTS XML into SSML.
 
 | SAPI XML | SSML |
