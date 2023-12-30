@@ -11,10 +11,16 @@
 - **`<context>` tag** that tells the voice what a certain confusable part is supposed to mean. For example, what date `03/04/01` is.
 - **`<pron>` tag** that inserts a specified pronunciation, when the engine doesn't know how to pronounce a word.
 
-
 ## Not supported SAPI 5 features
 
 - **Skipping**. The engine ignores all skipping requests.
 - Applying volume and rate adjustments **during speaking**.
 - **Phoneme event**. Viseme event, however, is supported.
 - **`<partofsp>` tag** that specifies which part of speech a word is (noun, verb, etc.).
+
+## Not supported features when using embedded voices
+
+If you are using the local/offline/embedded natural voices, these features will be unavailable.
+
+- `<silence>` tag (SAPI) / `<break>` tag (SSML)
+- `<emph>` tag (SAPI) / `<emphasis>` tag (SSML)
