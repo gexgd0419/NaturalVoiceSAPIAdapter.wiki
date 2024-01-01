@@ -15,6 +15,7 @@
 
 - **Skipping**. The engine ignores all skipping requests.
 - Applying volume and rate adjustments **during speaking**.
+- **`SPF_NLP_SPEAK_PUNC`** flag specifying that punctuation characters should be expanded into words.
 - **Phoneme event**. Viseme event, however, is supported.
 - **`<partofsp>` tag** that specifies which part of speech a word is (noun, verb, etc.).
 
