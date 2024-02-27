@@ -25,3 +25,11 @@ If you are using the local/offline/embedded natural voices, these features will 
 
 - `<silence>` tag (SAPI) / `<break>` tag (SSML)
 - `<emph>` tag (SAPI) / `<emphasis>` tag (SSML)
+
+## Limitation when using Microsoft Edge online voices
+
+Microsoft Edge online voices only recognize some of the SSML tags, such as `<speak>`, `<voice>`, and `<prosody>`.
+
+If there's an unrecognized tag in the SSML text, it will be rejected by the server. So this engine removes all such tags and converts them to plain text.
+
+Voice audio data will be fetched in `24kHz 96kbps mono MP3` format, then converted to `24kHz 16Bit mono` wave data.
