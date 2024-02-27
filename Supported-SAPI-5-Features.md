@@ -4,7 +4,7 @@
 - **Volume and Rate adjustment**. Volume can be 0 to 100, and rate can be -10 (1/3x speed) to 10 (3x speed).
 - **Pitch adjustment**. Pitch can be -10 (50% lower) to 10 (50% higher).
 - **Word boundary event** that tells the client which word is being spoken right now.
-- **Viseme event** that tells the client the current [viseme][8] being pronounced. The client can use them to show real-time mouth positions.
+- **Viseme event** that tells the client the current [viseme][1] being pronounced. The client can use them to show real-time mouth positions.
 - **Bookmark event** that will be sent to the client whenever a bookmark tag `<bookmark mark="xx"/>` is reached.
 - **`<silence>` tag** that pauses the voice for a specified duration.
 - **`<emph>` tag** that emphasizes a section of text.
@@ -33,3 +33,5 @@ Microsoft Edge online voices only recognize some of the SSML tags, such as `<spe
 If there's an unrecognized tag in the SSML text, it will be rejected by the server. So this engine removes all such tags and converts them to plain text.
 
 Voice audio data will be fetched in `24kHz 96kbps mono MP3` format, then converted to `24kHz 16Bit mono` wave data.
+
+[1]: https://learn.microsoft.com/azure/ai-services/speech-service/how-to-speech-synthesis-viseme
