@@ -34,6 +34,7 @@ Values marked as "Boolean" types can be either true (any non-zero value), or fal
 | `AzureVoiceRegion` | REG_SZ | The region for `AzureVoiceKey`. |
 | `EdgeVoicesOverrideAzureVoices` | REG_DWORD (boolean) | When there are an Edge voice and an Azure voice with the same name (e.g. Jenny), the Azure voice will be hidden from the list. |
 | `DefaultErrorMode` | REG_DWORD | Defaulted to 0. When set to 2, a message box will be shown when an error occurs. By default, errors will be written to the log, and reported to the client application if possible. |
+| `LanguageForUnknownLocales` | REG_SZ | The language ID(s) provided to SAPI for voices in language without a language ID. For example, `jv-ID` (Javanese, Indonesia) and `su-ID` (Sundanese, Indonesia) do not have language IDs even on Windows 11, but SAPI requires each voice to have a language ID. By default, voices in those languages will be disabled. If you want to use them, you can set `LanguageForUnknownLocales` to a hexadecimal string (without `0x` prefix) of a language ID, such as `409` to pretend that the voices are American English voices. This may work or not, depending on the client application. |
 
 
 [1]: https://learn.microsoft.com/windows/win32/api/minidumpapiset/nf-minidumpapiset-minidumpwritedump
