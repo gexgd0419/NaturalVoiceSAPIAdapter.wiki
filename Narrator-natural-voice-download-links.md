@@ -2,7 +2,13 @@ These are the currently available Narrator natural voices on Windows 11, and the
 
 Although Narrator on Windows 10 does not support natural voices, you can still install these voices on Windows 10 (build 17763 or above) using the following links, and use the voices via this TTS engine.
 
-If your system is Windows 7/8/10 (below build 17763), or if you cannot use the Microsoft Store, you can use [store.rg-adguard.net](https://store.rg-adguard.net/) to convert the Microsoft Store link to a link to the MSIX file of the voice. Download and unzip the MSIX file (as if it were a ZIP file) to a folder (you can have multiple voice folders in the same parent folder), and make sure its path contains no non-ASCII character. Finally, set the parent folder as "Local voice path" in the installer.
+If your system is Windows 7/8/10 (below build 17763), or if you cannot use the Microsoft Store, you can:
+1. Copy the Microsoft Store link of a Windows 11 Narrator voice from below.
+2. Use [store.rg-adguard.net](https://store.rg-adguard.net/) to get a link to download the **MSIX file** of the voice.
+3. Prepare a folder to store the voice folders. Make sure its path contains no non-ASCII character.
+4. Unzip the MSIX file (as if it were a ZIP file) to its sub folder. You can have multiple voice sub folders in the same parent folder. Make sure the sub folder's name contains no non-ASCII character.
+5. Set the parent folder as "Local voice path" in the installer.
+6. Do not put things other than voice sub folders inside this parent folder, or voice loading may fail.
 
 | Language                    | Name                | Local Name | Gender | Link                                                           |
 |-----------------------------|---------------------|------------|--------|----------------------------------------------------------------|
