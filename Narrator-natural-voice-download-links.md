@@ -18,9 +18,9 @@ If your system is Windows 7/8/10 (below build 17763), or if you cannot use the M
 | English (India)             | Microsoft Prabhat   | Prabhat    | Male   | [Link](https://www.microsoft.com/store/productId/9PMB6HGFBWDD) |
 | English (United Kingdom)    | Microsoft Ryan      | Ryan       | Male   | [Link](https://www.microsoft.com/store/productId/9MT2574707FH) |
 | English (United Kingdom)    | Microsoft Sonia     | Sonia      | Female | [Link](https://www.microsoft.com/store/productId/9NGZ44VVJ0T8) |
-| English (United States)     | Microsoft Aria      | Aria       | Female | [Link](https://www.microsoft.com/store/productId/9NL69Z8MT4WT) |
-| English (United States)     | Microsoft Guy       | Guy        | Male   | [Link](https://www.microsoft.com/store/productId/9NKKZTPST9PC) |
-| English (United States)     | Microsoft Jenny     | Jenny      | Female | [Link](https://www.microsoft.com/store/productId/9NFLWLX5G2HQ) |
+| English (United States)     | Microsoft Aria      | Aria       | Female | [Link to v2](https://www.microsoft.com/store/productId/9MT3MDCCXWRT), [Link to v1](https://www.microsoft.com/store/productId/9NL69Z8MT4WT) |
+| English (United States)     | Microsoft Guy       | Guy        | Male   | [Link to v2](https://www.microsoft.com/store/productId/9PC9NR8V4BFG), [Link to v1](https://www.microsoft.com/store/productId/9NKKZTPST9PC) |
+| English (United States)     | Microsoft Jenny     | Jenny      | Female | [Link to v2](https://www.microsoft.com/store/productId/9PFS84F4W50P), [Link to v1](https://www.microsoft.com/store/productId/9NFLWLX5G2HQ) |
 | French (France)             | Microsoft Denise    | Denise     | Female | [Link](https://www.microsoft.com/store/productId/9PC6SZHM7JXN) |
 | French (France)             | Microsoft Henri     | Henri      | Male   | [Link](https://www.microsoft.com/store/productId/9N1PBWRGLP1L) |
 | German (Germany)            | Microsoft Conrad    | Conrad     | Male   | [Link](https://www.microsoft.com/store/productId/9N8KX9CTV81V) |
